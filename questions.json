@@ -1,0 +1,150 @@
+[
+  {
+    "questionNo": 1,
+    "question": "Choose the sentence that has both a helping verb and a main verb.",
+    "options": [
+      "She sings a song.",
+      "They were playing football.",
+      "The sky is blue.",
+      "The cat sleeps."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Identify the action verb in this sentence: <br>“The teacher explains the lesson clearly.”",
+    "options": ["teacher", "explains", "clearly", "lesson"],
+    "correct": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Which sentence includes a linking verb?",
+    "options": [
+      "The cake tastes sweet.",
+      "The students shouted loudly.",
+      "They played cricket.",
+      "She reads daily."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Which sentence includes a helping verb?",
+    "options": [
+      "I am doing my homework.",
+      "The sky looks clear.",
+      "The children laughed loudly.",
+      "The house is big."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Choose the sentence with an action verb.",
+    "options": [
+      "The book is interesting.",
+      "She dances gracefully.",
+      "He seems tired.",
+      "They are excited."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "In the sentence \"The dog was barking loudly,\" what is the verb \"was\" doing?",
+    "options": ["It is a linking verb.", "It is a helping verb."],
+    "correct": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "In the sentence \"The teacher is kind,\" what is the verb \"is\" doing?",
+    "options": ["It is a helping verb.", "It is a linking verb."],
+    "correct": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "In the sentence \"They have completed the puzzle,\" what is the verb \"have\" doing?",
+    "options": [
+      "It is a linking verb.",
+      "It is a helping verb.",
+      "It is a describing word."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "In the sentence \"The cookies smell yummy,\" what is the verb \"smell\" doing?",
+    "options": [
+      "It is a helping verb.",
+      "It is an action verb.",
+      "It is a linking verb."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "In the sentence \"She will paint a picture,\" what is the verb \"will\" doing?",
+    "options": ["It is a helping verb.", "It is a linking verb."],
+    "correct": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "What is the linking verb in this sentence?<br> That cat seems friendly.",
+    "options": ["seems", "cat", "friendly", "That"],
+    "correct": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which word is the linking verb?<br> The cake turned out perfect.",
+    "options": ["cake", "perfect", "turned out", "out"],
+    "correct": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Identify the linking verb:<br> The garden stays green all year.",
+    "options": ["stays", "garden", "green", "all"],
+    "correct": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "What is the helping verb in:<br> 'They are playing football'?",
+    "options": ["playing", "football", "are", "They"],
+    "correct": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Find the linking verb in the sentence:<br> He acts bravely in scary situations.",
+    "options": ["brave", "he", "acts", "in"],
+    "correct": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "Fill in the blank with an appropriate action verb. <br>Maya _______ her hands before dinner.",
+    "options": ["is", "washes", "being", "was"],
+    "correct": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blank with an appropriate action verb.<br> The cat _______ on the warm window sill.",
+    "options": ["sat", "can", "is", "does"],
+    "correct": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blank with an appropriate linking verb.<br> He _______ a good friend to everyone.",
+    "options": ["run", "is", "play", "writes"],
+    "correct": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank with an appropriate linking verb.<br> The flowers _______ beautiful in the sunlight.",
+    "options": ["smell", "run", "eat", "write"],
+    "correct": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank with an appropriate helping verb.<br> The children _______ playing in the park.",
+    "options": ["have", "is", "are", "was"],
+    "correct": 2
+  }
+]
